@@ -442,7 +442,7 @@ function renderPedido(id, pedido) {
     const inputObs = document.createElement("textarea");
     inputObs.rows = "2";
     inputObs.placeholder = "📝 Observação opcional para a Produção";
-    inputObs.value = pedido.observacao || "";
+    inputObs.value = "";
     inputObs.style.cssText = "margin-top: 5px; width: 100%; resize: vertical;";
     div.appendChild(inputObs);
 
