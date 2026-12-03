@@ -202,7 +202,32 @@ footer {
   0% { transform: scale(1); }
   50% { transform: scale(1.1); }
   100% { transform: scale(1); }
-} 
+}
+
+ /* AVISO TEMPORÁRIO À PRODUÇÃO */
+.aviso-producao {
+    background: #fff8db;
+    border: 2px solid #e6c85a;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 15px 0 10px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.aviso-titulo {
+    color: #a66b00;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.aviso-texto {
+    color: #805600;
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.6;
+}
  
 </style>
 </head>
@@ -220,6 +245,16 @@ footer {
   <img src="zoom.png" alt="brinquedo zoom" class="logo-extra">  
 <!-- pode adicionar mais imagens abaixo -->
   <!-- <img src="outra.png" alt="Outro brinquedo" class="logo-extra"> -->
+</div>
+
+ <!-- AVISO TEMPORÁRIO À PRODUÇÃO -->
+<div class="aviso-producao">
+    <div class="aviso-titulo">⚠️ AVISO À PRODUÇÃO</div>
+    <div class="aviso-texto">
+        Estamos limpando o descarte!<br>
+        Faça seu pedido e aguarde!<br>
+        Obrigado!
+    </div>
 </div>
 
 <div id="container-chat" style="background: #fff; border: 2px solid #0b63d6; border-radius: 12px; margin: 10px 0 20px 0; overflow: hidden;">
